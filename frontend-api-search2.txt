@@ -1,0 +1,53 @@
+﻿
+src\api\api.js:29:export async function login(username, password) {
+src\api\api.js:38:export async function fetchCities(token) {
+src\api\api.js:54:export async function fetchReports(token) {
+src\api\api.js:61:export async function saveCity(city, token) {
+src\api\api.js:72:export async function deleteCity(id, token) {
+src\api\api.js:80:export async function updateReport(id, report, token) {
+src\api\api.js:89:export async function deleteReport(id, token) {
+src\api\api.js:97:export async function analyzeReport(description) {
+src\api\api.js:106:export async function fetchAiActions() {
+src\context\AuthContext.js:18:  function login(data){
+src\pages\AdminDashboard.js:2:import { fetchCities, saveCity, deleteCity, 
+fetchReports, updateReport, deleteReport, analyzeReport, fetchAiActions } from 
+'../api/api';
+src\pages\AdminDashboard.js:18:    
+fetchCities(user.token).then(setCities).catch(() => setError('Unable to load 
+cities.'));
+src\pages\AdminDashboard.js:19:    
+fetchReports(user.token).then(setReports).catch(() => setError('Unable to load 
+reports.'));
+src\pages\AdminDashboard.js:20:    
+fetchAiActions().then(setAiActions).catch(() => setError('Unable to load AI 
+actions.'));
+src\pages\AdminDashboard.js:26:      
+fetchCities(user.token).then(setCities).catch(() => {});
+src\pages\AdminDashboard.js:27:      
+fetchReports(user.token).then(setReports).catch(() => {});
+src\pages\AdminDashboard.js:28:      
+fetchAiActions().then(setAiActions).catch(() => {});
+src\pages\AdminDashboard.js:48:      const updated = await saveCity(editing, 
+user?.token);
+src\pages\AdminDashboard.js:53:      const actions = await fetchAiActions();
+src\pages\AdminDashboard.js:69:        await deleteCity(id, user?.token);
+src\pages\AdminDashboard.js:73:        const actions = await fetchAiActions();
+src\pages\AdminDashboard.js:97:      const updated = await 
+updateReport(editingReport.id, editingReport, user?.token);
+src\pages\AdminDashboard.js:102:      const actions = await fetchAiActions();
+src\pages\AdminDashboard.js:112:        await deleteReport(id, user?.token);
+src\pages\AdminDashboard.js:116:        const actions = await fetchAiActions();
+src\pages\AdminDashboard.js:127:        const analysis = await 
+analyzeReport(editingReport.description);
+src\pages\Home.js:5:import { fetchAiActions } from '../api/api';
+src\pages\Home.js:23:      fetchAiActions().then(setAiActions).catch(() => {});
+src\pages\Home.js:25:        fetchAiActions().then(setAiActions).catch(() => 
+{});
+src\pages\Login.js:6:export default function Login() {
+src\pages\Login.js:30:      const data = await apiLogin(form.username.trim(), 
+form.password);
+src\pages\Login.js:31:      login(data);
+src\pages\ReportIssue.js:9:    fetchCities().then(setCities).catch(() => 
+{}).finally(() => setLoading(false));
+
+
